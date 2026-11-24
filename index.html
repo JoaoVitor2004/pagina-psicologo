@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arbormore Medical — Saúde Mental</title>
+<meta name="theme-color" content="#FFFFFF">
+<meta name="description" content="Escuta, compreensão e planejamento de uma jornada de apoio sob medida.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<noscript><style>.pre{display:none!important}</style></noscript>
+<style>
+:root{color-scheme:light;--bg:#FFFFFF;--sec:#FFFFFF;--ink:#121212;--ink2:#2a2a2a;--acc:#A96E4E;--stone:#e9dcd2;--card:#FFFFFF;--ring:#FFFFFF;--cta:#FFFFFF;--ctx:#FFFFFF;--line:rgba(18,18,18,.12);--hl:rgba(169,110,78,.09);--serif:'Cormorant Garamond','Times New Roman',serif;--sans:'Jost',system-ui,sans-serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:300 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:49}
+a{color:inherit;text-decoration:none}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:6px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.bar{position:fixed;inset:0 0 auto;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:left;z-index:60}
+.pre{position:fixed;inset:0;z-index:100;background:var(--bg);display:grid;place-items:center}
+.pre svg{width:72px;height:72px;fill:none;stroke:var(--ink);stroke-width:1;stroke-linecap:round}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(24px + env(safe-area-inset-top,0px)) 5vw 20px;transition:background .5s}
+nav.solid{background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.logo{display:flex;align-items:center;gap:10px;font:400 clamp(20px,2vw,26px)/.95 var(--serif)}
+.logo svg{width:30px;height:30px;fill:none;stroke:var(--ink);stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
+h1{font:400 clamp(56px,9.2vw,150px)/.92 var(--serif);letter-spacing:-.015em}
+.ln{display:block;overflow:hidden;padding-bottom:.07em}.ln>span{display:block}
+.rule{width:46px;height:1px;background:var(--ink);margin:clamp(22px,3vw,42px) 0}
+.sec{background:var(--sec);padding:clamp(60px,7vw,100px) 5vw 0}
+.lbl{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink2)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.6vw,22px);margin:24px 0 clamp(56px,7vw,96px);perspective:900px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:clamp(20px,2.2vw,32px);display:flex;flex-direction:column;min-height:210px;will-change:transform}
+.ico{border:1px solid var(--line);width:46px;height:46px;border-radius:50%;background:var(--ring);display:grid;place-items:center;flex:none}
+.card .ico{margin-bottom:16px}
+.card h3{font:400 clamp(16px,1.5vw,20px)/1.2 var(--sans);margin-bottom:8px}
+.card p{font-size:clamp(12.5px,1.05vw,15px);color:var(--ink2);max-width:24ch}
+.go{margin-top:auto;padding-top:20px;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.card:hover .go{transform:translateX(8px)}
+.ph{display:flex;align-items:center;gap:18px}
+.ph h2,.cta h2{font:400 clamp(36px,4.2vw,60px)/1 var(--serif)}
+.ph i{width:46px;height:1px;background:linear-gradient(90deg,var(--ink2),transparent)}
+.sub{font-size:14px;color:var(--ink2);margin:8px 0 38px}
+.steps{--c:clamp(46px,5vw,64px);list-style:none;padding:0 0 clamp(48px,6vw,84px);display:flex}
+.steps li{flex:1;position:relative;text-align:center;padding:0 8px}
+.steps .ico{margin:0 auto 16px;width:var(--c);height:var(--c)}
+.steps h4{font:400 clamp(13px,1.2vw,16px)/1.3 var(--sans);margin-bottom:4px}
+.steps p{font-size:clamp(11px,.95vw,13.5px);color:var(--ink2);max-width:17ch;margin:auto}
+.dots{position:absolute;top:calc(var(--c)/2);left:calc(50% + var(--c)/2 + 12px);right:calc(-50% + var(--c)/2 + 12px);border-top:1.5px dotted var(--ink2);opacity:.5;transform-origin:left}
+.cta{border-top:1px solid var(--line);position:relative;overflow:hidden;background:var(--cta);padding:clamp(56px,6vw,92px) 5vw;display:flex;align-items:center;justify-content:space-between;gap:32px}
+.lights{position:absolute;inset:-20% -6%;filter:blur(7px);background:
+radial-gradient(ellipse 110px 36px at 10% 30%,var(--hl),transparent 72%),radial-gradient(ellipse 80px 28px at 24% 70%,var(--hl),transparent 72%),radial-gradient(ellipse 130px 40px at 42% 22%,var(--hl),transparent 72%),radial-gradient(ellipse 90px 32px at 58% 62%,var(--hl),transparent 72%),radial-gradient(ellipse 120px 38px at 76% 28%,var(--hl),transparent 72%),radial-gradient(ellipse 100px 30px at 90% 72%,var(--hl),transparent 72%),radial-gradient(ellipse 70px 24px at 68% 90%,var(--hl),transparent 72%)}
+.cta>div,.cta>a{position:relative}
+.cta p{max-width:30ch;font-size:clamp(14px,1.2vw,17px);font-weight:400;margin-top:16px}
+.btn{display:inline-flex;align-items:center;gap:clamp(28px,4vw,56px);padding:20px 32px;border-radius:999px;background:var(--acc);color:#f4f3ee;font-size:15px;white-space:nowrap}
+.btn svg{transition:transform .5s cubic-bezier(.2,.7,.2,1)}.btn:hover svg{transform:translateX(6px)}
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:var(--bg)}
+.hero img{position:absolute;top:0;left:0;width:calc(100% + 40px);height:100%;object-fit:cover;object-position:60% center}
+.veil{position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0,var(--bg) 34%,color-mix(in srgb,var(--bg) 90%,transparent) 44%,color-mix(in srgb,var(--bg) 62%,transparent) 56%,color-mix(in srgb,var(--bg) 24%,transparent) 70%,transparent 86%)}
+.st{position:absolute;inset:0 auto 0 12vw;width:min(42%,540px);display:flex;align-items:center}
+.st h2{font:300 clamp(20px,2.3vw,32px)/1.2 var(--sans);margin-bottom:14px}
+.st h2.big{font:400 clamp(44px,6.4vw,100px)/1 var(--serif);letter-spacing:-.01em;margin-bottom:20px}
+.st p{font-size:clamp(14px,1.2vw,18px);color:var(--ink);max-width:28ch}
+.hint{position:absolute;left:12vw;bottom:calc(28px + env(safe-area-inset-bottom,0px));display:flex;align-items:center;gap:14px;font-size:13px;color:var(--ink)}
+.hint i{width:44px;height:1px;background:var(--ink);transform-origin:left;animation:hn 2.2s ease-in-out infinite}
+@keyframes hn{50%{transform:scaleX(.3)}}
+.menu{position:relative;width:48px;height:48px;border-radius:50%;border:1px solid color-mix(in srgb,var(--ink) 28%,transparent);background:color-mix(in srgb,var(--bg) 72%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:var(--ink);cursor:pointer;z-index:2}
+.menu i{position:absolute;left:14px;right:14px;height:1.5px;background:currentColor;transition:transform .5s cubic-bezier(.2,.7,.2,1),top .5s cubic-bezier(.2,.7,.2,1)}
+.menu i:first-child{top:19px}.menu i:last-child{top:27px}
+.menu[aria-expanded=true] i:first-child{top:23px;transform:rotate(45deg)}.menu[aria-expanded=true] i:last-child{top:23px;transform:rotate(-45deg)}
+.panel{position:fixed;inset:0;z-index:45;background:var(--bg);display:flex;flex-direction:column;justify-content:center;padding:0 5vw;clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .8s cubic-bezier(.77,0,.18,1),visibility 0s .8s}
+body.mo{overflow:hidden}
+body.mo .panel{clip-path:inset(0);visibility:visible;transition:clip-path .9s cubic-bezier(.77,0,.18,1),visibility 0s}
+.panel a{display:block;overflow:hidden;width:fit-content;font:400 clamp(44px,8vw,110px)/1.1 var(--serif);transition:opacity .4s}
+.panel a span{display:block;transform:translateY(110%);transition:transform .8s cubic-bezier(.16,1,.3,1)}
+body.mo .panel a span{transform:none;transition-delay:calc(.35s + var(--i)*.08s)}
+.pl:hover a:not(:hover){opacity:.4}
+.pf{position:absolute;left:5vw;bottom:calc(28px + env(safe-area-inset-bottom,0px));font-size:13px;color:var(--ink2)}
+@media(prefers-reduced-motion:reduce){.panel,.panel a span,.hint i{transition:none!important;animation:none!important}}
+h1,.st h2.big,.ph h2,.cta h2,.tst h2{color:var(--acc)}
+.pre svg{stroke:var(--acc)}
+.menu{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 45%,transparent)}
+.rule{background:var(--acc)}
+.card p,.steps p,.sub,.st p,.lbl,.pf{color:var(--ink)}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.lenis.lenis-stopped{overflow:hidden}
+@media(prefers-reduced-motion:no-preference){html:not(.lenis){scroll-behavior:smooth}}
+.tst{position:relative;height:100svh;min-height:620px;display:flex;flex-direction:column;justify-content:center;gap:clamp(26px,5vh,56px);overflow:hidden;border-top:1px solid var(--line)}
+.tst-head{text-align:center;padding:0 5vw}
+.tst-head h2{font:400 clamp(34px,4.6vw,68px)/1.05 var(--serif)}
+.tst-head p{margin-top:12px;font-size:clamp(14px,1.2vw,17px)}
+.tst-body{display:flex;align-items:center;gap:clamp(24px,4vw,64px);padding-left:5vw}
+.tst-side{flex:0 0 clamp(190px,20vw,300px)}
+.tst-side .q{width:60px;height:40px;fill:var(--acc);margin-bottom:22px}
+.tst-side h3{font:400 clamp(20px,2vw,30px)/1.25 var(--sans);margin-bottom:28px}
+.tctl{display:flex;align-items:center;gap:12px}
+.tctl button{background:none;border:0;color:var(--ink);cursor:pointer;padding:6px;display:grid}
+.tprog{flex:1;height:2px;background:var(--line);position:relative;overflow:hidden}
+.tprog i{position:absolute;inset:0;background:var(--acc);transform:scaleX(0);transform-origin:left}
+.tst-view{flex:1;min-width:0;overflow-x:auto;scrollbar-width:none}
+.tst-track{display:flex;gap:clamp(16px,2vw,28px);width:max-content;padding:4px 5vw 28px 0;will-change:transform}
+.tc{flex:none;width:clamp(290px,30vw,440px);display:flex;flex-direction:column;gap:24px}
+.tb{position:relative;border:1px solid var(--line);border-radius:18px;padding:clamp(22px,2.4vw,34px);min-height:clamp(170px,22vh,230px);font-size:clamp(14.5px,1.15vw,17px);line-height:1.65;color:var(--ink)}
+.tb::after{content:"";position:absolute;left:30px;bottom:-8px;width:14px;height:14px;background:var(--bg);border:solid var(--line);border-width:0 1px 1px 0;transform:rotate(45deg)}
+.ta{display:flex;align-items:center;gap:14px;padding-left:12px}
+.av{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:400 18px var(--serif);flex:none}
+.ta b{display:block;font-weight:400;font-size:15px}.ta small{font-size:12.5px;color:var(--ink2)}
+@media(prefers-reduced-motion:reduce){.tst{height:auto;padding:80px 0}}
+@media(max-width:700px){
+.hero img{object-position:62% center}
+.tst{gap:20px;min-height:560px}
+.tst-body{flex-direction:column;align-items:stretch;gap:20px;padding-left:0}
+.tst-side{flex:none;padding:0 6vw}
+.tst-side .q{width:38px;height:25px;margin-bottom:10px}
+.tst-side h3{margin-bottom:16px}
+.tst-view{padding-left:6vw}
+.tc{width:78vw}
+.st{left:6vw;right:6vw;width:auto;align-items:flex-end;padding-bottom:17svh}
+.veil{background:linear-gradient(0deg,var(--bg) 0,color-mix(in srgb,var(--bg) 92%,transparent) 34%,color-mix(in srgb,var(--bg) 60%,transparent) 54%,transparent 84%)}
+.hint{left:6vw}
+.cards{grid-template-columns:1fr}
+.steps{flex-direction:column;gap:26px}
+.steps li{display:grid;grid-template-columns:var(--c) 1fr;column-gap:16px;text-align:left;padding:0}
+.steps .ico{margin:0;grid-row:span 2}
+.steps p{margin:0;max-width:none}.dots{display:none}
+.cta{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<clipPath id="bl" clipPathUnits="objectBoundingBox"><path d="M.73 0H1V1H.28C.1 .86 0 .6 0 .38 0 .2 .12 .13 .3 .09 .5 .05 .62 .03 .73 0Z"/></clipPath>
+<g id="spr"><path d="M7 28C7 18 11 10 20 4"/><path d="M9 22c-4-1-6-4-6-7 4 0 6 2 6 7zM12 17c-2-3-1-6 1-8 3 2 3 5-1 8zM15 12c0-3 2-5 5-6 0 3-2 5-5 6zM9 25c3-1 6 0 8 2-3 2-6 1-8-2z"/></g>
+<g id="arr"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></g>
+<g id="usr"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></g>
+<g id="lef"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></g>
+<g id="msg"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></g>
+<g id="ear"><path d="M6 8.5a6.5 6.5 0 1 1 13 0c0 6-6 6-6 10a3.5 3.5 0 1 1-7 0"/><path d="M15 8.5a2.5 2.5 0 0 0-5 0v1a2 2 0 1 1 0 4"/></g>
+<g id="fil"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8M16 13H8M16 17H8"/></g>
+<g id="map"><path d="M14.1 5.55a2 2 0 0 0 1.79 0l3.66-1.83A1 1 0 0 1 21 4.62v12.76a1 1 0 0 1-.55.9l-4.55 2.28a2 2 0 0 1-1.79 0l-4.21-2.1a2 2 0 0 0-1.79 0l-3.66 1.82A1 1 0 0 1 3 19.38V6.62a1 1 0 0 1 .55-.9l4.55-2.27a2 2 0 0 1 1.79 0z"/><path d="M15 5.76v15M9 3.24v15"/></g>
+<g id="spt"><path d="M7 20h10"/><path d="M10 20c5.5-2.5.8-6.4 3-10"/><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"/><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"/></g>
+</defs></svg>
+
+<div class="bar"></div>
+<div class="pre" aria-hidden="true"><svg viewBox="0 0 32 32"><use href="#spr"/></svg></div>
+
+<nav id="nav" aria-label="Principal">
+  <a class="logo" href="#top" aria-label="Arbormore Medical"><svg viewBox="0 0 32 32"><use href="#spr"/></svg><span>Arbormore<br>Medical</span></a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="panel" aria-label="Abrir o menu"><i></i><i></i></button>
+</nav>
+<div class="panel" id="panel" aria-hidden="true"><div class="pl"><a href="#servizi" style="--i:0"><span>Serviços</span></a><a href="#metodo" style="--i:1"><span>Método</span></a><a href="#metodo" style="--i:2"><span>Projetos</span></a><a href="#contatto" style="--i:3"><span>Contato</span></a></div><p class="pf">Arbormore Medical</p></div>
+
+<main id="top">
+<section class="hero">
+  <img id="bgimg" src="imagens/sala-aconchegante.jpg" alt="Sala de atendimento aconchegante com duas poltronas e iluminação âmbar" fetchpriority="high" decoding="async">
+  <div class="veil"></div>
+  <div class="st"><div class="in">
+    <h1><span class="ln"><span>Saúde</span></span><span class="ln"><span>Mental</span></span></h1>
+    <div class="rule"></div>
+    <h2 class="fade">Avaliação</h2>
+    <p class="fade">Escuta, compreensão e planejamento de uma jornada de apoio sob medida.</p>
+  </div></div>
+  <div class="st"><div class="in"><h2 class="big">Escuta</h2><p>Acolhemos a sua história sem julgamento.</p></div></div>
+  <div class="st"><div class="in"><h2 class="big">Jornada</h2><p>Plano personalizado com encontros e ferramentas compartilhadas passo a passo.</p></div></div>
+  <div class="st"><div class="in"><h2 class="big">Apoio</h2><p>Acompanhamento contínuo e revisão dos objetivos ao longo do tempo.</p></div></div>
+  <div class="hint"><i></i><span>Role</span></div>
+</section>
+
+<section class="sec" id="servizi">
+  <p class="lbl rv">Nossos serviços</p>
+  <div class="cards">
+    <article class="card"><span class="ico"><svg class="i"><use href="#usr"/></svg></span><h3>Avaliação</h3><p>Entrevista inicial e análise da necessidade para definir a jornada mais adequada.</p><svg class="i go"><use href="#arr"/></svg></article>
+    <article class="card"><span class="ico"><svg class="i"><use href="#lef"/></svg></span><h3>Jornada</h3><p>Plano personalizado com encontros e ferramentas compartilhadas passo a passo.</p><svg class="i go"><use href="#arr"/></svg></article>
+    <article class="card"><span class="ico"><svg class="i"><use href="#msg"/></svg></span><h3>Apoio</h3><p>Acompanhamento contínuo e revisão dos objetivos ao longo do tempo.</p><svg class="i go"><use href="#arr"/></svg></article>
+  </div>
+  <div id="metodo">
+    <div class="ph rv"><h2>Jornada</h2><i></i></div>
+    <p class="sub rv">Um método claro, centrado na pessoa.</p>
+    <ol class="steps">
+      <li><span class="ico"><svg class="i"><use href="#ear"/></svg></span><h4>1. Escuta</h4><p>Acolhemos a sua história sem julgamento.</p><i class="dots"></i></li>
+      <li><span class="ico"><svg class="i"><use href="#fil"/></svg></span><h4>2. Avaliação</h4><p>Aprofundamos juntos as áreas de interesse.</p><i class="dots"></i></li>
+      <li><span class="ico"><svg class="i"><use href="#map"/></svg></span><h4>3. Plano</h4><p>Definimos objetivos e estratégias compartilhadas.</p><i class="dots"></i></li>
+      <li><span class="ico"><svg class="i"><use href="#usr"/></svg></span><h4>4. Acompanhamento</h4><p>Caminhamos ao seu lado com encontros regulares.</p><i class="dots"></i></li>
+      <li><span class="ico"><svg class="i"><use href="#spt"/></svg></span><h4>5. Revisão</h4><p>Revemos os passos dados e os próximos passos.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="tst" id="testimonianze">
+  <div class="tst-head"><h2 class="t-rv">Palavras que permanecem</h2><p class="t-rv">Histórias de pessoas, contadas com as suas próprias palavras.</p></div>
+  <div class="tst-body">
+    <div class="tst-side t-rv">
+      <svg class="q" viewBox="0 0 52 34" aria-hidden="true"><path d="M10 34V20C10 10 14 4 22 1l2 4c-4 2-6 6-6 10h7v19zM34 34V20c0-10 4-16 12-19l2 4c-4 2-6 6-6 10h7v19z"/></svg>
+      <h3>O que dizem as pessoas que acompanhamos</h3>
+      <div class="tctl"><button id="tprev" aria-label="Depoimento anterior"><svg class="i"><use href="#arr" transform="rotate(180 12 12)"/></svg></button><span class="tprog"><i></i></span><button id="tnext" aria-label="Próximo depoimento"><svg class="i"><use href="#arr"/></svg></button></div>
+    </div>
+    <div class="tst-view"><div class="tst-track">
+      <!-- Textos de exemplo: substituir por depoimentos reais, publicados com o consentimento das pessoas -->
+      <figure class="tc"><blockquote class="tb"><p>Aqui entra o depoimento real de um paciente: poucas linhas, escritas com as suas palavras e publicadas com o seu consentimento.</p></blockquote><figcaption class="ta"><span class="av">N</span><span><b>Nome C.</b><small>Texto de exemplo</small></span></figcaption></figure>
+      <figure class="tc"><blockquote class="tb"><p>Este é um texto de exemplo para mostrar como um depoimento aparecerá na página. Substitua por um relato autêntico.</p></blockquote><figcaption class="ta"><span class="av">N</span><span><b>Nome C.</b><small>Texto de exemplo</small></span></figcaption></figure>
+      <figure class="tc"><blockquote class="tb"><p>Exemplo de um depoimento mais curto.</p></blockquote><figcaption class="ta"><span class="av">N</span><span><b>Nome C.</b><small>Texto de exemplo</small></span></figcaption></figure>
+      <figure class="tc"><blockquote class="tb"><p>Quarto espaço de exemplo. Adicione ou remova os cartões conforme os depoimentos disponíveis.</p></blockquote><figcaption class="ta"><span class="av">N</span><span><b>Nome C.</b><small>Texto de exemplo</small></span></figcaption></figure>
+    </div></div>
+  </div>
+</section>
+
+<section class="cta" id="contatto">
+  <div class="lights" aria-hidden="true" style="position:absolute"></div>
+  <div>
+    <h2><span class="ln"><span>Agende uma</span></span><span class="ln"><span>consulta</span></span></h2>
+    <p class="rv">Escolha o momento mais adequado para você. Um profissional estará à disposição para as primeiras informações.</p>
+  </div>
+  <a class="btn mag" href="#contatto"><span>Agendar uma consulta</span><svg class="i"><use href="#arr"/></svg></a>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+(()=>{
+const $=(s,c=document)=>c.querySelector(s),$$=(s,c=document)=>[...c.querySelectorAll(s)];
+const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const nav=$('#nav'),menu=$('#menu'),panel=$('#panel'),im=$('#bgimg'),hint=$('.hint');
+let lenis;
+const setMenu=o=>{document.body.classList.toggle('mo',o);menu.setAttribute('aria-expanded',o);menu.setAttribute('aria-label',o?'Fechar o menu':'Abrir o menu');panel.setAttribute('aria-hidden',!o);lenis&&(o?lenis.stop():lenis.start())};
+menu.onclick=()=>setMenu(!document.body.classList.contains('mo'));
+addEventListener('keydown',e=>{if(e.key==='Escape')setMenu(false)});
+
+if(!window.gsap||!window.ScrollTrigger){$('.pre').remove();return}
+gsap.registerPlugin(ScrollTrigger);
+if(!rm&&window.Lenis){lenis=new Lenis({duration:1.4,easing:t=>Math.min(1,1.001-Math.pow(2,-10*t)),wheelMultiplier:.9});lenis.on('scroll',ScrollTrigger.update);gsap.ticker.add(t=>lenis.raf(t*1000));gsap.ticker.lagSmoothing(0)}
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const h=a.getAttribute('href'),t=h==='#top'?document.body:$(h);if(!t)return;e.preventDefault();setMenu(false);lenis?lenis.scrollTo(t,{offset:h==='#contatto'?0:-30}):t.scrollIntoView({behavior:rm?'auto':'smooth'})}));
+ScrollTrigger.create({trigger:'.sec',start:'top 80px',end:'max',onToggle:t=>nav.classList.toggle('solid',t.isActive)});
+
+if(rm){$('.pre').remove();$$('.st').forEach((e,i)=>i&&e.remove());$('#tprev').onclick=()=>$('.tst-view').scrollBy({left:-320});$('#tnext').onclick=()=>$('.tst-view').scrollBy({left:320})}else{
+  gsap.set('.bar',{scaleX:0});
+  gsap.set('.hero .ln>span',{yPercent:112});gsap.set('.hero .fade',{opacity:0,y:18});gsap.set('.rule',{scaleX:0,transformOrigin:'left'});gsap.set(im,{scale:1.12});gsap.set('nav .logo,nav .menu,.hint>*',{opacity:0});
+  const t0=gsap.timeline({delay:.15});
+  t0.fromTo('.pre use',{opacity:0,scale:.9,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.9,ease:'power2.out'})
+    .to('.pre',{yPercent:-100,duration:1.1,ease:'power4.inOut'},'+=.25')
+    .to(im,{scale:1,duration:2.6,ease:'power3.out'},'-=.6')
+    .to('.hero .ln>span',{yPercent:0,duration:1.4,stagger:.14,ease:'expo.out'},'-=1.8')
+    .to('.rule',{scaleX:1,duration:1.1,ease:'power3.inOut'},'-=1')
+    .to('.hero .fade',{opacity:1,y:0,duration:1.1,stagger:.12,ease:'power3.out'},'-=.8')
+    .to('.bar',{scaleX:.25,duration:1.1,ease:'power3.out'},'<')
+    .to('nav .logo,nav .menu',{opacity:1,duration:1,stagger:.1},'-=1.2')
+    .to('.hint>*',{opacity:1,duration:1},'-=.6');
+
+  // Hero fixo: o scroll controla o vídeo e a troca de textos; ao fim do vídeo a página segue
+  const small=innerWidth<700;
+  const tl=gsap.timeline({scrollTrigger:{trigger:'.hero',start:'top top',end:()=>'+='+innerHeight*(small?3.2:4.4),pin:true,scrub:1,anticipatePin:1,invalidateOnRefresh:true,onToggle:t=>gsap.to('.bar',{opacity:t.isActive?1:0,duration:.4,overwrite:'auto'}),onUpdate:s=>{hint.style.opacity=Math.max(0,1-s.progress*25)}}});
+  $$('.st .in').forEach((el,i,a)=>{
+    if(i){gsap.set(el,{opacity:0,y:70});tl.to(el,{opacity:1,y:0,duration:.55,ease:'power2.out'},i+.08);tl.fromTo('.bar',{scaleX:i/4},{scaleX:(i+1)/4,duration:.55,ease:'power2.out',immediateRender:false},i+.08)}
+    if(i<a.length-1)tl.to(el,{opacity:0,y:-60,duration:.4,ease:'power1.in'},i+.68)});
+  tl.to({},{duration:.01},3.99);
+  tl.fromTo(im,{x:0},{x:-34,duration:4,ease:'none',immediateRender:false},0);
+
+  // Depoimentos: seção fixa em 100% de altura; o scroll desliza os cards na horizontal
+  const tw=$('.tst-view'),tk=$('.tst-track'),cards=$$('.tc');tw.style.overflow='hidden';
+  const dist=()=>Math.max(0,tk.scrollWidth-tw.clientWidth);
+  const tt=gsap.timeline({scrollTrigger:{trigger:'.tst',start:'top top',end:()=>'+='+Math.max(innerHeight*.8,dist()*1.15),pin:true,scrub:1,anticipatePin:1,invalidateOnRefresh:true}});
+  tt.to(tk,{x:()=>-dist(),ease:'none'},0).to('.tprog i',{scaleX:1,ease:'none'},0);
+  const go=d=>{const st=tt.scrollTrigger,x=-gsap.getProperty(tk,'x');let i=0,b=1e9;cards.forEach((c,k)=>{const q=Math.abs(c.offsetLeft-x);if(q<b){b=q;i=k}});i=Math.min(cards.length-1,Math.max(0,i+d));const pr=dist()?Math.min(1,cards[i].offsetLeft/dist()):0,y=st.start+pr*(st.end-st.start);lenis?lenis.scrollTo(y):scrollTo({top:y,behavior:'smooth'})};
+  $('#tprev').onclick=()=>go(-1);$('#tnext').onclick=()=>go(1);
+  const ts={trigger:'.tst',start:'top 75%'};
+  gsap.from('.t-rv',{opacity:0,y:40,duration:1,stagger:.12,ease:'power3.out',scrollTrigger:ts});
+  gsap.from('.tc',{opacity:0,y:60,duration:1.1,stagger:.12,delay:.2,ease:'power3.out',scrollTrigger:ts});
+  gsap.from('.tst-side .q',{scale:.6,rotate:-8,transformOrigin:'0 100%',duration:1.2,ease:'back.out(1.6)',scrollTrigger:ts});
+
+  gsap.from('.rv',{opacity:0,y:24,duration:1,stagger:.1,ease:'power3.out',scrollTrigger:{trigger:'.sec',start:'top 80%'}});
+  gsap.from('.card',{opacity:0,y:56,duration:1.1,stagger:.14,ease:'power3.out',scrollTrigger:{trigger:'.cards',start:'top 85%'}});
+  const st={trigger:'.steps',start:'top 85%'};
+  gsap.from('.steps li',{opacity:0,y:34,duration:1,stagger:.14,ease:'power3.out',scrollTrigger:st});
+  gsap.from('.dots',{scaleX:0,duration:1,stagger:.18,delay:.3,ease:'power2.inOut',scrollTrigger:st});
+  gsap.from('.cta .ln>span',{yPercent:112,duration:1.3,stagger:.12,ease:'expo.out',scrollTrigger:{trigger:'.cta',start:'top 75%'}});
+  gsap.from('.cta .btn',{opacity:0,y:30,duration:1,delay:.3,ease:'power3.out',scrollTrigger:{trigger:'.cta',start:'top 75%'}});
+  gsap.fromTo('.lights',{yPercent:8,xPercent:-3},{yPercent:-10,xPercent:4,ease:'none',scrollTrigger:{trigger:'.cta',start:'top bottom',end:'bottom top',scrub:true}});
+
+  if(matchMedia('(hover:hover)').matches){
+    $$('.card').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;gsap.to(c,{rotateY:x*8,rotateX:-y*8,transformPerspective:800,duration:.5,ease:'power2.out'})});c.addEventListener('pointerleave',()=>gsap.to(c,{rotateX:0,rotateY:0,duration:.9,ease:'power3.out'}))});
+    $$('.mag').forEach(b=>{const x=gsap.quickTo(b,'x',{duration:.6,ease:'power3'}),y=gsap.quickTo(b,'y',{duration:.6,ease:'power3'});b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();x((e.clientX-r.left-r.width/2)*.28);y((e.clientY-r.top-r.height/2)*.35)});b.addEventListener('pointerleave',()=>{x(0);y(0)})});
+  }
+}
+addEventListener('pagehide',()=>{ScrollTrigger.getAll().forEach(t=>t.kill());lenis&&lenis.destroy()});
+})();
+</script>
+</body>
+</html>
